@@ -1,0 +1,77 @@
+@font-face {
+    font-family: ssr;
+    src: url(./NeueMachina-Regular_DQCmjH1st.ttf);
+}*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: ssr;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
+#nav{
+    padding: 10px 30px;
+}
+#nav a{
+    color: black;
+    font-size: 25px;
+    margin-right: 30px;
+    text-decoration: none;
+}
+#main>h1{
+    font-size: 250px;
+    padding-left: 50px;
+    font-weight: 400;
+}
+#btleft{
+    width: 300px;
+    position: absolute;
+    bottom: 20%;
+    left: 3%;
+}
+#btleft h3{
+    font-size: 30px
+}
+#btleft h4{
+    font-size: 30px;
+    margin-top: 30px;
+}
+#btbar{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 30px 50px;
+    position: absolute;
+    bottom: 0;
+}
+#btbar a{
+   color: black;
+   text-decoration: none;
+   font-size: 25px;
+}
+#main>img{
+    height: 300px;
+    position: absolute;
+}
+#main #First{
+    height: 300px;
+    top: 45%;
+    left: 55%;
+}
+#main #second{
+    height: 300px;
+    top: 40%;
+    left: 40%;
+}
+#main #third{
+    height: 200px;
+    top: 60%;
+    left: 30%;
+}
